@@ -1,0 +1,1 @@
+{"name": "DIVANGELION LIFE OS · Локально", "short_name": "DIVAN Local", "start_url": "./", "display": "standalone", "theme_color": "#100f14", "background_color": "#100f14", "icons": [{"src": "icon192.png", "type": "image/png", "sizes": "192x192"}, {"src": "icon512.png", "type": "image/png", "sizes": "512x512"}], "id": "./", "scope": "./"}
